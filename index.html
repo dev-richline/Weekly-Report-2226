@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="UC2WWtFYLqU6IDtSYNrDWKH330qS1rt3mSJZGhGgQCo" />
+    <title>تقرير المسئولين الاسبوعي - ريتش لاين</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 900: '#020617', 800: '#0f172a', 700: '#1e293b' },
+                        brand: { blue: '#38bdf8', gold: '#f59e0b', indigo: '#818cf8', emerald: '#10b981', rose: '#f43f5e', purple: '#a855f7', teal: '#14b8a6', orange: '#f97316' }
+                    },
+                    fontFamily: { cairo: ['Cairo', 'sans-serif'] },
+                    animation: { 'float': 'float 6s ease-in-out infinite', 'pulse-slow': 'pulse 4s infinite' },
+                    keyframes: { float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-15px)' } } }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { 
+            font-family: 'Cairo', sans-serif; 
+            background: linear-gradient(180deg, #020617 0%, #0f172a 100%);
+            background-attachment: fixed;
+            color: #e2e8f0; 
+            scroll-behavior: smooth; 
+            overflow-x: hidden; 
+            min-height: 100vh;
+        }
+        .glass-card { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.5s ease; }
+        .glass-card:hover { transform: translateY(-5px); border-color: rgba(56, 189, 248, 0.3); box-shadow: 0 20px 40px -10px rgba(56, 189, 248, 0.15); }
+        .section-title { position: relative; display: inline-block; margin-bottom: 1.5rem; font-size: 1.75rem; font-weight: 800; color: #fff; }
+        .section-title::after { content: ''; position: absolute; bottom: -0.5rem; right: 0; width: 60px; height: 4px; background: linear-gradient(90deg, #38bdf8, transparent); }
+        .reveal-on-scroll { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+        .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+        .list-dot li { position: relative; padding-right: 1.5rem; margin-bottom: 0.75rem; line-height: 1.7; }
+        .list-dot li::before { content: '•'; position: absolute; right: 0; color: currentColor; font-weight: bold; font-size: 1.2rem; top: -2px; opacity: 0.7; }
+        .client-badge { display: inline-block; padding: 0.25rem 1rem; border-radius: 9999px; font-size: 0.875rem; font-weight: 700; margin-bottom: 1rem; }
+        .sub-title { font-weight: 700; color: #fff; margin-top: 1rem; margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.25rem; display: inline-block; }
+        .link-btn { display: inline-flex; align-items: center; gap: 0.5rem; color: #38bdf8; font-weight: 600; font-size: 0.9rem; margin-top: 0.5rem; hover:underline; transition: color 0.3s; }
+        .link-btn:hover { color: #fff; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="relative min-h-[50vh] flex flex-col justify-center items-center text-center px-4 pt-12">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-blue/10 blur-[120px] rounded-full -z-10 animate-pulse-slow"></div>
+        <div class="animate-float w-full max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-6xl font-black text-white mb-4 tracking-tight leading-tight">تقرير المسئولين الأسبوعي</h1>
+            <p class="text-lg md:text-2xl font-bold text-brand-blue/90">الأسبوع الثاني - شهر فبراير ٢٠٢٦</p>
+        </div>
+        <div class="mt-8 h-1 w-24 bg-brand-blue rounded-full opacity-50"></div>
+    </header>
+
+    <main class="container mx-auto px-4 md:px-6 max-w-6xl space-y-20 pb-32">
+
+        <!-- Ahmed Sami Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-blue/20 text-brand-blue flex items-center justify-center text-2xl font-bold">A</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">أحمد سامي</h2>
+                    <p class="text-brand-indigo font-medium">مسئول الميديا "إن هاوس" - ريتش لاين</p>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 md:p-12 rounded-[2rem] border-l-4 border-l-brand-blue">
+                <ul class="list-dot text-base md:text-lg text-slate-300 [&>li::before]:text-brand-blue">
+                    <li>متابعة حملات الليدز وإجراء تحسينات دورية عليها من أجل البدء في الحصول على الليدز مرة أخرى ورفع جودتها.</li>
+                    <li>متابعة شيت الليدز من أجل الوقوف على جودة العملاء المحتملين وتحسين الحملات بناءً على الجودة الموجودة في الشيت.</li>
+                    <li>متابعة تصميمات يناير ورمضان ويوم التأسيس من أجل تجديد المحتوى على المنصة الاعلانية وتحقيق أفضل نتائج ممكنة.</li>
+                    <li>متابعة تصوير الاسكريبتات من أجل مواكبة السوق في الحملات الاعلانية والتي يركز معظمها على الفيديوهات عوضاً عن التصميمات.</li>
+                    <li>متابعة إعداد مقاس سناب من الفيديو الموجود من أجل استخدامه في حملة لزيادة الوعي بالعلامة التجارية نظراً لفكرة الفيديو الجيدة.</li>
+                    <li>إطلاق حملة على التصميمات الجديدة التي تم توفيرها من قبل فريق التصميم.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Abdullah Qasem Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-purple/20 text-brand-purple flex items-center justify-center text-2xl font-bold">B</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">عبدالله قاسم</h2>
+                    <p class="text-brand-purple font-medium">مسئول ميديا العملاء</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Client: Wadud Real Estate -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl relative group">
+                    <span class="client-badge bg-brand-purple/20 text-brand-purple">ودود العقارية</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                        <li>تم حل مشكلات تتبع الحملات الإعلانية على Google.</li>
+                        <li>تم حل مشكلة توثيق حساب TikTok بنجاح.</li>
+                        <li>تنفيذ طلب بانر إعلاني داخل TikTok Lead Form.</li>
+                        <li>متابعة الحملات الإعلانية بشكل مستمر.</li>
+                        <li>جاري العمل على مهام التصميم المطلوبة.</li>
+                    </ul>
+                </div>
+
+                <!-- Client: Sport Car -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl relative group">
+                    <span class="client-badge bg-brand-purple/20 text-brand-purple">سبورت كار</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                        <li>متابعة الحملات الإعلانية بشكل مستمر.</li>
+                        <li>رصد الأداء والعمل على التحسينات حسب النتائج.</li>
+                    </ul>
+                </div>
+
+                <!-- Client: Medical Complex -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl relative group">
+                    <span class="client-badge bg-brand-purple/20 text-brand-purple">المجمع الطبي</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                        <li>تنفيذ تعديلات متعددة على التصاميم الإعلانية بناءً على الملاحظات.</li>
+                        <li>في انتظار تفعيل الحسابات الإعلانية على Instagram لبدء الحملات.</li>
+                    </ul>
+                </div>
+
+                <!-- Client: Law Surface (New) -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl relative group">
+                    <span class="client-badge bg-brand-purple/20 text-brand-purple">Law Surface</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                        <li>إعداد العرض الفني (Proposal).</li>
+                        <li>عقد اجتماع Brief مع العميل.</li>
+                        <li>جاري العمل على الخطة الإعلانية.</li>
+                        <li>تم الاتفاق على يوم السبت لإنهاء الأكسس والبلان في نفس اليوم (بإذن الله).</li>
+                    </ul>
+                </div>
+
+                <!-- Action Plans & Social Media -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl relative group md:col-span-2 bg-gradient-to-r from-slate-900/50 to-brand-purple/5">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <span class="client-badge bg-brand-purple/20 text-brand-purple">خطط العمل - جزء إدارة الحملات الأعلانية</span>
+                            <p class="text-sm text-slate-400 mb-2">تم إعداد خطط العمل لكل من:</p>
+                            <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                                <li>سبورت كار</li>
+                                <li>Law Surface</li>
+                                <li>شهد الخليج</li>
+                                <li>شركة المتحدة</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <span class="client-badge bg-brand-purple/20 text-brand-purple">السوشيال ميديا</span>
+                            <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-purple">
+                                <li>مراجعة خطط السوشيال ميديا الخاصة بـ RichLine.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Ibrahim Ahmed Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-gold/20 text-brand-gold flex items-center justify-center text-2xl font-bold">I</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">إبراهيم أحمد</h2>
+                    <p class="text-brand-gold font-medium">مسئول قسم الجرافيك والسيلز - ريتش لاين</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6">
+                
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-gold/10">
+                    <h3 class="text-xl font-bold text-brand-gold mb-6 border-b border-brand-gold/10 pb-4">ملخص أعمال الأسبوع</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        
+                        <!-- Content -->
+                        <div>
+                            <h4 class="sub-title text-brand-gold">أولاً: إعداد وكتابة المحتوى الخاص بالتصاميم</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-gold">
+                                <li>تم إعداد المحتوى النصي الخاص بالصور والتصاميم بما يتناسب مع كل خدمة مقدمة داخل المجمع الطبي.</li>
+                                <li>كتابة هوك جذاب لكل تصميم يلفت الانتباه ويزيد من معدل التفاعل.</li>
+                                <li>مراعاة أن يكون الأسلوب متوافق مع هوية المجمع وطبيعة الجمهور المستهدف.</li>
+                                <li>تنسيق الرسائل التسويقية بحيث تكون واضحة، مختصرة، وتحفّز العميل على اتخاذ إجراء (حجز – استفسار – تواصل).</li>
+                                <li>ضمان توافق المحتوى مع التصميم من حيث توزيع النصوص والمساحات لتحقيق أفضل تأثير بصري وتسويقي.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Design Improvements -->
+                        <div>
+                            <h4 class="sub-title text-brand-gold">ثانياً: تطوير وتحسين التصاميم الخاصة بالمجمع الطبي</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-gold">
+                                <li>تم الانتهاء من تنفيذ مجموعة من التصاميم الأساسية الخاصة بالمجمع الطبي.</li>
+                                <li>تم مراجعة الخط المستخدم في الهوية البصرية والتعديل عليه بما يتناسب مع طبيعة النشاط الطبي، ليكون أوضح وأكثر احترافية وسهولة في القراءة.</li>
+                                <li>تم تحسين التناسق البصري بين العناصر المختلفة داخل التصاميم لضمان مظهر أكثر تنظيمًا وجاذبية.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Ramadan Theme -->
+                        <div>
+                            <h4 class="sub-title text-brand-gold">ثالثاً: إضافة أجواء رمضانية على التصاميم</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-gold">
+                                <li>تم إدخال لمسات وأجواء رمضانية على المواد التصميمية بما يتناسب مع الموسم.</li>
+                                <li>الحفاظ على هوية المجمع الطبية مع إضافة الطابع الرمضاني بشكل متوازن دون التأثير على الطابع الاحترافي.</li>
+                                <li>ضبط الألوان والعناصر الزخرفية لتكون متناسقة مع الهوية العامة وتعكس روح الشهر الكريم.</li>
+                            </ul>
+                        </div>
+
+                        <!-- UI & Alternatives -->
+                        <div>
+                            <h4 class="sub-title text-brand-gold">رابعاً وخامساً: UI والتصاميم البديلة</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-gold">
+                                <li class="mb-4"><strong>رابعاً (واجهة المستخدم):</strong> تم العمل على تصميم واجهة المستخدم بما يتوافق مع طبيعة الخدمات الطبية، التركيز على سهولة الاستخدام (User Experience) وتنظيم الأقسام بشكل واضح، تحسين توزيع العناصر والمساحات لضمان وضوح المحتوى وسهولة التصفح.</li>
+                                <li><strong>خامساً (تصميم بديل):</strong> تم تنفيذ تصميم إضافي كخيار بديل، يتيح مرونة في الاختيار بين أكثر من اتجاه بصري، مراعاة اختلاف الأسلوب مع الحفاظ على نفس الهوية والطابع العام للمجمع.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Sales / Hiring -->
+                    <div class="mt-8 p-6 bg-brand-gold/5 rounded-xl border border-brand-gold/10">
+                        <h4 class="font-bold text-brand-gold mb-3">سادساً: بدء إجراءات توظيف تيلي سيلز ناطق باللهجة السعودية <span class="text-white bg-red-500/20 px-2 py-1 rounded text-xs mr-2 border border-red-500/30">هولد حالياً بناء علي طلب أ/مشعل</span></h4>
+                        <ul class="list-dot text-slate-300 [&>li::before]:text-brand-gold">
+                            <li>يتم حاليًا العمل على توظيف مسؤول تيلي سيلز يجيد التحدث باللهجة السعودية بطلاقة.</li>
+                            <li>الهدف هو تحسين جودة التواصل مع العملاء داخل السوق السعودي وزيادة معدلات الإغلاق.</li>
+                            <li>التركيز على اختيار شخصية تتمتع بمهارات إقناع عالية والتزام وجدية في العمل.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Links -->
+                    <div class="flex flex-wrap gap-4 mt-6 pt-6 border-t border-brand-gold/10">
+                        <a href="https://drive.google.com/drive/folders/1cdAHj03gqiC67qpdik8yjGirKI3H6aaZ" target="_blank" class="link-btn text-brand-gold hover:text-white bg-slate-800/50 px-4 py-2 rounded-lg transition-colors hover:bg-brand-gold/20">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                            تصاميم مجمع الوداد الطبي (Drive)
+                        </a>
+                        <a href="https://www.figma.com/design/BIY2u47kFEAADt2aTwSox1/Wodad-Medical-UI?node-id=0-1&p=f&t=9TTj4mFhqGt9hlax-0" target="_blank" class="link-btn text-brand-gold hover:text-white bg-slate-800/50 px-4 py-2 rounded-lg transition-colors hover:bg-brand-gold/20">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+                            UI مجمع الوداد (Figma)
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Ahmed Tarek Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-indigo/20 text-brand-indigo flex items-center justify-center text-2xl font-bold">T</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">أحمد طارق</h2>
+                    <p class="text-brand-indigo font-medium">مسئول الجرافيك</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Richline -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-indigo/10">
+                    <span class="client-badge bg-brand-indigo/20 text-brand-indigo">ريتش لاين (14 مقال)</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-indigo">
+                        <li>تم مراجعة التصاميم السابقة وإجراء التعديلات المطلوبة وفق الملاحظات المعتمدة.</li>
+                        <li>تحسين التفاصيل البصرية وضبط عناصر التصميم لضمان الاتساق والجودة.</li>
+                        <li>استكمال بقية التصاميم وفق النهج المعتمد لتحقيق توحيد الهوية البصرية.</li>
+                    </ul>
+                    <a href="https://drive.google.com/drive/folders/1LOyu_BqWLJaAWosbAhluNyBDUKrlu0zL?usp=sharing" target="_blank" class="link-btn">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        عرض الملفات
+                    </a>
+                </div>
+
+                <!-- Gamer 2 Light -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-indigo/10">
+                    <span class="client-badge bg-brand-indigo/20 text-brand-indigo">جيمر ٢ لايت (تصميم واحد)</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-indigo">
+                        <li>مراجعة التصميم المنفذ خلال الأسبوع الماضي وتنفيذ التعديلات المطلوبة.</li>
+                        <li>إعداد تصميم جديد مُحسَّن يعكس التوجيهات المعتمدة ويعزز جودة الإخراج النهائي.</li>
+                    </ul>
+                    <a href="https://drive.google.com/drive/folders/1KDUQM-oVPr4WQD80JzVqmAwSDuQJcKHd?usp=sharing" target="_blank" class="link-btn">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        عرض الملفات
+                    </a>
+                </div>
+
+                <!-- Wadud Real Estate -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-indigo/10">
+                    <span class="client-badge bg-brand-indigo/20 text-brand-indigo">ودود العقارية</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-indigo">
+                        <li>تنفيذ المواد التصميمية المطلوبة وفق نطاق المشروع المعتمد.</li>
+                        <li>الالتزام بالهوية البصرية وضبط العناصر بما يتناسب مع طبيعة النشاط والمحتوى.</li>
+                    </ul>
+                    <a href="https://drive.google.com/drive/folders/1TJwwC8ZNgfuHVHDwoZKnwkWVF7wUUHc2?usp=sharing" target="_blank" class="link-btn">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        عرض الملفات
+                    </a>
+                </div>
+
+                <!-- Ramadan Campaigns -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-indigo/10">
+                    <span class="client-badge bg-brand-indigo/20 text-brand-indigo">حملات رمضان ويوم التأسيس (3 تصاميم)</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-indigo">
+                        <li>إعداد ثلاثة تصاميم خاصة بالمواسم وفق التوجه الإبداعي المعتمد.</li>
+                        <li>مراعاة الهوية الثقافية، وتسلسل العناصر البصرية، وضمان وضوح الرسائل التسويقية.</li>
+                    </ul>
+                    <a href="https://drive.google.com/drive/folders/1Mnl4-2RC6j_iSJ_fMDnPJZf03BNc6qiP?usp=sharing" target="_blank" class="link-btn">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        عرض الملفات
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yomna Qzamel Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-emerald/20 text-brand-emerald flex items-center justify-center text-2xl font-bold">Y</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">يمني قزامل</h2>
+                    <p class="text-brand-emerald font-medium">مسئولة الـ SEO</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Itqan Client -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-l-4 border-l-brand-emerald">
+                    <span class="client-badge bg-brand-emerald/20 text-brand-emerald">أولاً: عميل إتقان</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-slate-300">
+                        <div>
+                            <ul class="list-dot [&>li::before]:text-brand-emerald">
+                                <li>تم إجراء بحث كلمات مفتاحية للمقالات والمنشورات الخاصة بالخريطة.</li>
+                                <li>تم كتابة الـ Schema.</li>
+                                <li>تم عقد اجتماع مع العميل وشرح تحليل الموقع بالكامل، مع استعراض الكلمات المفتاحية وخطة العمل للشهر الأول.</li>
+                                <li class="text-yellow-400/80 font-medium">في انتظار إرسال صلاحيات خريطة الموقع والداش بورد لمباشرة العمل.</li>
+                                <li class="text-yellow-400/80 font-medium">في انتظار تزويدنا بأهم الخدمات المراد التركيز عليها.</li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <h4 class="sub-title text-brand-emerald border-0 mb-0">روابط العمل:</h4>
+                            <a href="https://www.canva.com/design/DAHBCQoKT88/suV1kOuw5DA8OifmIUoCHg/edit" target="_blank" class="p-3 bg-slate-800/50 rounded-lg flex items-center gap-3 hover:bg-brand-emerald/10 transition-colors">
+                                <span class="text-brand-emerald">📊</span> الخطة (Canva)
+                            </a>
+                            <a href="https://docs.google.com/spreadsheets/d/1seFOj4igpwBGrdJRBSf4wS-9c0rH_MyyS6dMts-Bcgg/edit?gid=0#gid=0" target="_blank" class="p-3 bg-slate-800/50 rounded-lg flex items-center gap-3 hover:bg-brand-emerald/10 transition-colors">
+                                <span class="text-brand-emerald">📍</span> Keywords for Map
+                            </a>
+                            <a href="https://docs.google.com/spreadsheets/d/1QEYxWNGhh8bRTK_lm-eqEU4hSMiX0E0lJzchEZMA2WA/edit?gid=0#gid=0" target="_blank" class="p-3 bg-slate-800/50 rounded-lg flex items-center gap-3 hover:bg-brand-emerald/10 transition-colors">
+                                <span class="text-brand-emerald">📝</span> New Blogs Sheet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moda Style -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-emerald/10">
+                    <span class="client-badge bg-brand-emerald/20 text-brand-emerald">ثانياً: عميلة مودا ستايل</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-emerald">
+                        <li>تم التواصل مع الدعم الفني بخصوص إعادة تفعيل وسائل الدفع.</li>
+                        <li>تم رفع جميع الأوراق والبيانات مرة أخرى.</li>
+                        <li><strong>الحالة الحالية لوسائل الدفع:</strong> جاري المراجعة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amal Reda Section -->
+        <section class="reveal-on-scroll">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-2xl bg-brand-rose/20 text-brand-rose flex items-center justify-center text-2xl font-bold">A</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-white">أمل رضا</h2>
+                    <p class="text-brand-rose font-medium">مسئولة السوشيال ميديا</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Richline -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-rose/10">
+                    <span class="client-badge bg-brand-rose/20 text-brand-rose">أولاً: ريتش لاين</span>
+                    <ul class="list-dot text-slate-300 space-y-2 [&>li::before]:text-brand-rose">
+                        <li>الانتهاء من إعداد التحليل الشامل (Analysis) وخطة العمل (Plan) الخاصة بالمشروع.</li>
+                        <li>تضمين الجوانب الاستراتيجية والتشغيلية بما يضمن وضوح الأهداف ومسار التنفيذ.</li>
+                    </ul>
+                    <a href="https://drive.google.com/drive/folders/1-4RmQTrLV4xZz_XZ0a80OpvvburipC_u?usp=sharing" target="_blank" class="link-btn text-brand-rose hover:text-white mt-4">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        عرض ملفات الخطة والتحليل
+                    </a>
+                </div>
+
+                <!-- Itqan -->
+                <div class="glass-card p-6 md:p-8 rounded-3xl border-brand-rose/10 md:col-span-2">
+                    <span class="client-badge bg-brand-rose/20 text-brand-rose">ثانياً: إتقان</span>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-4">
+                        
+                        <!-- Part 1 -->
+                        <div class="space-y-4">
+                            <h4 class="font-bold text-white border-b border-brand-rose/20 pb-2 inline-block">1) إعداد التحليل وخطة العمل</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-rose">
+                                <li>العمل على إعداد التحليل الاستراتيجي وخطة التنفيذ الخاصة بالمشروع.</li>
+                                <li>تنظيم المحاور الرئيسية وتحديد التوصيات بما يتوافق مع أهداف المشروع ومتطلبات السوق.</li>
+                            </ul>
+                            <a href="https://www.canva.com/design/DAHBBizf2w8/qSFpm7E6KsaGhBdoGVoPPg/edit?utm_content=DAHBBizf2w8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="link-btn text-brand-rose hover:text-white text-xs">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                                رابط التصميم (Canva)
+                            </a>
+                        </div>
+
+                        <!-- Part 2 -->
+                        <div class="space-y-4">
+                            <h4 class="font-bold text-white border-b border-brand-rose/20 pb-2 inline-block">2) اجتماع البريف (Brief Meeting)</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-rose">
+                                <li>حضور اجتماع البريف لمناقشة متطلبات المشروع، الأهداف، والجمهور المستهدف.</li>
+                                <li>توثيق النقاط الأساسية لضمان توافق الخطة مع رؤية العميل.</li>
+                            </ul>
+                            <a href="https://drive.google.com/drive/folders/1iZxsWz98ZogaC8OzAO9atMB2fQFTaMak?usp=sharing" target="_blank" class="link-btn text-brand-rose hover:text-white text-xs">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                عرض ملفات الاجتماع
+                            </a>
+                        </div>
+
+                        <!-- Part 3 -->
+                        <div class="space-y-4">
+                            <h4 class="font-bold text-white border-b border-brand-rose/20 pb-2 inline-block">3) اجتماع الخطة (Plan Meeting)</h4>
+                            <ul class="list-dot text-sm text-slate-300 [&>li::before]:text-brand-rose">
+                                <li>حضور اجتماع عرض ومناقشة خطة العمل.</li>
+                                <li>مراجعة الملاحظات وتحديث المحاور بما يضمن جاهزية التنفيذ وفق التوجيهات المعتمدة.</li>
+                            </ul>
+                            <a href="https://www.canva.com/design/DAHBBizf2w8/qSFpm7E6KsaGhBdoGVoPPg/edit?utm_content=DAHBBizf2w8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="link-btn text-brand-rose hover:text-white text-xs">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                عرض الخطة (Canva)
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center pb-12 opacity-50 text-xs">
+        POWERED BY <span class="text-brand-blue font-bold">RICHLINE AGENCY TEC TEAM</span> &copy; 2026
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal-on-scroll').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
